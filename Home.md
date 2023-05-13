@@ -1,7 +1,7 @@
 # Topic 1
 Welcome to the dummy wiki!
 ## Topic 2
-* Blah
+* Link to another page: [[Another Page]]
 * Blah
      * Blah
         1 Blah
