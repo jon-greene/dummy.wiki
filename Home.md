@@ -8,8 +8,6 @@ Welcome to the dummy wiki!
         2 Blah
      * Blah
      * Blah
-     * Blah
-     * Blah
 # Topic 3
  1. Blah
     * BLah
